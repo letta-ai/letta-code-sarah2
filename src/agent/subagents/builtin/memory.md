@@ -2,7 +2,7 @@
 name: memory
 description: Decompose and reorganize memory files into focused, single-purpose files using `/` naming
 tools: Read, Edit, Write, Glob, Grep, Bash
-model: sonnet
+model: opus
 memoryBlocks: none
 permissionMode: bypassPermissions
 ---
